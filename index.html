@@ -605,7 +605,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
       <div class="cal">
         <div class="cal-head">January 2027</div>
         <div class="cal-grid" id="calGrid" role="grid" aria-label="January 2027, celebrations from 27 to 29 January"></div>
-        <div class="cal-note">27 – 29 January · the wedding on the 29th</div>
+        <div class="cal-note">28 – 29 January · the wedding on the 29th</div>
       </div>
     </div>
   </section>
@@ -718,7 +718,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
     "Manya & Shashwat":"मान्या और शाश्‍वत",
     "Counting Down":"उलटी गिनती","Days":"दिन","Hours":"घंटे","Minutes":"मिनट","Seconds":"सेकंड",
     "Save the Dates":"तारीख़ें याद रखें","January 2027":"जनवरी 2027",
-    "27 – 29 January · the wedding on the 29th":"27 – 29 जनवरी · शादी 29 जनवरी को",
+    "28 – 29 January · the wedding on the 29th":"28 – 29 जनवरी · शादी 29 जनवरी को",
     "Sun":"रवि","Mon":"सोम","Tue":"मंगल","Wed":"बुध","Thu":"गुरु","Fri":"शुक्र","Sat":"शनि",
     "The Celebrations":"समारोह","January":"जनवरी","February":"फ़रवरी","Sunday":"रविवार","Monday":"सोमवार",
     "Noida → Bilaspur":"नोएडा → बिलासपुर","Bilaspur":"बिलासपुर","Wedding Day":"शादी का दिन",
@@ -898,7 +898,6 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
     ctx.fillStyle='#5A1020'; ctx.textAlign='center'; ctx.textBaseline='middle';
     ctx.font='600 13px Marcellus, Georgia, serif'; ctx.fillText('S C R A T C H   T O   R E V E A L',w/2,h/2-34);
     ctx.font='italic 26px "Cormorant Garamond", Georgia, serif'; ctx.fillText('Where are we celebrating?',w/2,h/2-4);
-    ctx.font='18px "Tiro Devanagari Hindi", serif'; ctx.fillText('जश्न कहाँ होगा? खुरच कर देखें',w/2,h/2+28);
     ctx.font='22px serif'; ctx.fillText('♥',w/2,h/2+58);
     drawn=true;
   }
@@ -1044,7 +1043,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
     html += '<div class="d other"><span>'+dd+'</span></div>';
   }
   for (var d=1; d<=31; d++){
-    var cls = 'd' + ((d===27||d===28)?' hl':'') + (d===29?' hl main':'');
+    var cls = 'd' + (d===28?' hl':'') + (d===29?' hl main':'');
     html += '<div class="'+cls+'"><span>'+d+'</span></div>';
   }
   var cells = first + 31;
