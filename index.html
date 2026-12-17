@@ -471,11 +471,11 @@ html,body{scrollbar-width:none;-ms-overflow-style:none}
 html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
 </style>
 </head>
-<body>
+<body class="opened">
 
 
 <!-- Palace gate opening -->
-<div class="cover" id="cover">
+<div class="cover" id="cover" style="display:none">
   <button id="openBtn" type="button" hidden tabindex="-1" aria-hidden="true"></button>
   <div class="gate-backdrop gate-layer" aria-hidden="true"></div>
   <svg id="gateSvg" class="gate-svg gate-layer" viewBox="0 0 896 1200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A Chhattisgarhi palace gate opens and Manya and Shashwat greet you with a namaste">
@@ -504,7 +504,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
     <path id="lightSpill" d="M352 1032 H548 L760 1240 H140Z" fill="url(#gSpill)" opacity="0" style="display:none"/>
     <ellipse id="coupleGlow" cx="450" cy="1190" rx="280" ry="34" fill="url(#gHalo)" opacity="0" style="display:none"/>
   </svg>
-  <canvas id="coupleCanvas" class="gate-layer" aria-hidden="true"></canvas>
+  <canvas id="coupleCanvas" class="gate-layer" aria-hidden="true" style="display:none"></canvas>
   <svg id="gateFx" class="gate-fx gate-layer" viewBox="0 0 896 1200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
     <g id="sparkles"></g>
     <g id="nmText" opacity="0">
@@ -519,8 +519,8 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
       <div class="tap">Choose your language</div>
       <div class="tap-hi" lang="hi">अपनी भाषा चुनें</div>
       <div class="lang-pick">
-        <button type="button" data-lang="hi" lang="hi">हिंदी</button>
         <button type="button" data-lang="en">English</button>
+        <button type="button" data-lang="hi" lang="hi">हिंदी</button>
       </div>
     </div>
   </div>
@@ -1030,7 +1030,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
 </script>
 <script>
 (function(){
-  document.body.classList.add('js','locked');
+  document.body.classList.add('js');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* Calendar: January 2027 starts on a Friday */
